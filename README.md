@@ -3,7 +3,7 @@ I'm currently a Final year CSE student<br>I'm looking for a job<br>I'm a serious
 
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/asgrd992003) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Gurunath Reddy N A) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ASGRD) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gurunathreddyna@gmail.com) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/asgrd992003) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/gurunathreddyna090903) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ASGRD) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gurunathreddyna@gmail.com) 
 
 # 💻 Tech Stack:
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
